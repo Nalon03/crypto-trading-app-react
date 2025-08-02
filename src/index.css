@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Crypto Finance Design System - Dark theme with premium gradients */
+
+@layer base {
+  :root {
+    /* Dark crypto theme colors */
+    --background: 220 25% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 220 20% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    /* Crypto primary - Purple/Blue */
+    --primary: 259 94% 51%;
+    --primary-foreground: 210 20% 95%;
+
+    /* Secondary - Deep blue */
+    --secondary: 220 25% 15%;
+    --secondary-foreground: 210 20% 95%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 210 10% 65%;
+
+    /* Accent - Electric purple */
+    --accent: 270 85% 60%;
+    --accent-foreground: 210 20% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 15%;
+    --ring: 259 94% 51%;
+
+    --radius: 0.75rem;
+
+    /* Crypto-specific colors */
+    --crypto-primary: 259 94% 51%;
+    --crypto-secondary: 270 85% 60%;
+    --crypto-accent: 180 100% 50%;
+    --crypto-dark: 220 25% 8%;
+    --crypto-darker: 220 30% 6%;
+    
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(259 94% 51%) 0%, hsl(270 85% 60%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(220 25% 15%) 0%, hsl(220 20% 12%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 25% 8%) 0%, hsl(259 94% 51% / 0.1) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(220 20% 12%) 0%, hsl(220 25% 15%) 100%);
+    
+    /* Shadows */
+    --shadow-crypto: 0 10px 40px hsl(259 94% 51% / 0.2);
+    --shadow-card: 0 4px 20px hsl(220 30% 6% / 0.5);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: var(--gradient-hero);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .shadow-crypto {
+    box-shadow: var(--shadow-crypto);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+  
+  .crypto-glow {
+    box-shadow: 0 0 30px hsl(var(--crypto-primary) / 0.3);
+  }
+  
+  .crypto-border {
+    border: 1px solid hsl(var(--crypto-primary) / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
